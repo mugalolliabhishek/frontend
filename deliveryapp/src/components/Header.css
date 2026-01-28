@@ -1,0 +1,126 @@
+
+.navbar img{
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+}
+.navbar{
+    color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10vh;
+  
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 190px;
+    gap: 10px;
+   
+}
+.home a:hover{
+    color:blue;
+}
+.home a{
+   color: rgb(255, 255, 255);
+   text-decoration: none;
+   margin-left: 10px;
+}
+.home button:hover{
+    height: 10vh;
+    color: blue;
+    background-color: black;
+}
+.home button{
+background-color: transparent;
+border: rgb(255, 255, 255) solid 2px;
+border-radius: 5px;
+height: 5vh;
+color: white;
+margin-right: 10px;
+}
+.main-container{
+    background-color: orangered;
+    height: 160vh;
+    border-radius: 20px;
+}
+.heading{
+    color: white;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   gap: 5px;
+}
+.heading input{
+    margin-left: 10px;
+    height: 5vh;
+    border-radius:white solid 10px;
+    width: 200px;
+    
+}
+.food:hover{
+    width: 320px;
+    height: 350px;
+    box-shadow: gray 10px 5px 5px;
+}
+.food{
+    width: 300px;
+    height: 300px;
+    border: solid 2px rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    margin-left: 50px;
+    border-radius: 20px;
+}
+.food h1{
+    font-size: 20px;
+    margin-left: 20px;
+}
+.food p{
+    font-size:15px;
+    margin-left: 20px;
+}
+.food img{
+    height: 200px;
+    width: 150px;
+    margin-left: 150px;
+   
+}
+
+.food button{
+    width: 150px;
+    border-radius: 10px;
+    border-style: none;
+    background-color:bisque;
+    color: orange;
+    margin-left: 20px;
+}
+
+.picture{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10vh;
+}
+
+
+.empty{
+    background-color: white;
+    height: 2vh;
+    width: 1000px;
+    margin-top: 5vh;
+    margin-left: 20vh;
+    border-radius: 10px;
+    border: solid 1px black;
+}
+.mart img{
+    width: 300px;
+    height: 200px;
+    
+   
+}

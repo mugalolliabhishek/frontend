@@ -1,0 +1,171 @@
+.cake
+{
+  
+   
+    background-repeat: none;
+    width: 200px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   
+}
+.cake img:hover{
+      width: 250px;
+    height: 250px;
+    box-shadow: orangered 5px 5px 10px;
+    border-radius: 20px;
+}
+.cake img{
+    height: 200px;
+    width: 200px;
+  
+}
+.cake h2{
+    text-align: center;
+   
+}
+h1{
+    margin-left: 5px;
+    margin-top: 10vh;
+    margin-bottom: 5vh;
+}
+.order{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+     flex-wrap: wrap;
+}
+
+.discover{
+    height: 500px;
+    width: 400px;
+    border: solid black 2px;
+    border-radius: 10px;
+}
+.discover:hover{
+     height: 550px;
+    width: 400px;
+    box-shadow: orangered 10px 10px 20px;
+    border-radius: 20px;
+}
+.discover img{
+    height: 250px;
+    width: 400px;
+}
+.fastfood p{
+    padding-right: 20px;
+}
+.fastfood{
+    display: flex;
+gap: 210px;
+margin-left: 10px;
+}
+.box1{
+    background-color:rgb(209, 219, 209);
+    border-radius: 5px;
+    margin-left: 10px;
+}
+.box2{
+    background-color:rgb(67, 127, 37);
+    border-radius: 5px;
+    color: white;
+    margin-top: 2vh;
+    height: 6vh;
+    width: 380px;
+    margin-left: 10px;
+}
+.box3{
+    background-color:rgb(186, 181, 181);
+    border-radius: 5px;
+    color: green;
+    background-color: rgb(195, 216, 165);
+    margin-top: 2vh;
+    width: 380px;
+    margin-left: 10px;
+}
+.rest{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10vh;
+    gap: 25vh;
+    flex-wrap: wrap;
+    
+}
+.scanner img{
+       width: 50px;
+    height: 50px;
+    border-radius: 15px;
+   
+
+}
+.scanner{
+    background-color: black;
+    height: 50vh;
+    margin-top: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30vh;
+    
+}
+.scanner:hover{
+    height: 50vh;
+    width: 220vh;
+    box-shadow: orangered 10px 10px 10px;
+    border-radius: 20px;
+}
+.scanner p{
+    color: rgb(255, 255, 255);
+}
+.scanner h1{
+    color: white;
+}
+.scan img{
+    height: 45vh;
+    width : 400px;
+    background-color: transparent;
+    margin-top: 22.5vh;
+}
+.swiggy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   margin-right: 10vh;
+}
+.btn{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    border-radius: 10px;
+    
+}
+.btn1:hover{
+    box-shadow: rgb(199, 75, 29) 10px 5px 5px;
+border-radius: 20px;
+
+}
+.btn1:active{
+    box-shadow: rgb(199, 75, 29) 10px 5px 5px;
+border-radius: 20px;
+color: blue;
+background-color: orange;
+
+}
+.btn1{
+    width: 200px;
+    height: 100px;
+    font-size: 20px;
+}

@@ -1,0 +1,83 @@
+.logo img{
+    width: 150px;
+    height: 100px;
+}
+.logo p{
+    color: orangered;
+    font-size: x-large;
+    font-style: bold;
+}
+.main-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 140vh;
+    margin-top: 20vh;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.company{
+    width: 200px;
+   
+}
+.legal{
+    margin-top: 5vh;
+}
+.company button{
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+}
+.company button:hover{
+    box-shadow: orangered 5px 10px 5px;
+}
+.company button:active{
+    box-shadow: orangered 5px 10px 5px;
+    color: blue;
+    background-color: orange;
+}
+ img{
+    height: 30px;
+    width: 30px;
+   
+}
+.main-footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: solid 2px black;
+    margin-top: 10vh;
+    flex-wrap: wrap;
+    border-radius: 20px;
+}
+.main-footer:hover{
+  border: solid 5px gray;
+  border-radius: 40px;
+  box-shadow:orangered 10px 5px 5px;}
+.life{
+    margin-bottom: 30vh;
+}
+.headd{
+    margin-top: 8vh;
+}
+.google-icon img{
+    width: 200px;
+    height: 50px;
+   
+}
+.google-icon img:hover{
+   box-shadow: orangered 10px 10px 15px;
+   width: 250px;
+   height: 60px;
+   
+}
+.google-icon{
+     gap: 50px;
+}
+.icons{
+    gap: 20px;
+}
